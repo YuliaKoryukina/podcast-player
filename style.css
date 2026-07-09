@@ -135,8 +135,9 @@ img {
   gap: 24px;
 }
 .podcast-card {
-  width: 180px;
-  flex: 0 0 180px;
+  flex: 1 1 220px;
+  max-width: 280px;
+  min-width: 200px;
   background: var(--surface);
   border-radius: 8px;
   padding: 16px;
@@ -159,6 +160,14 @@ img {
   font-size: 13px;
   color: var(--muted);
 }
+.load-more {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 40px;
+  padding-bottom: 16px;
+}
+
 .load-more__btn {
   display: flex;
   align-items: center;
