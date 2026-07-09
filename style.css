@@ -159,6 +159,28 @@ img {
   font-size: 13px;
   color: var(--muted);
 }
+.load-more__btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 32px;
+  border-radius: 500px;
+  border: 1px solid var(--text);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.load-more__arrow {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.load-more__btn:hover {
+  background: #3e3e3e;
+}
 @media (max-width: 768px) {
   .sidebar {
     width: 72px;
